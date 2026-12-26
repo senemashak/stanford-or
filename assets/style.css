@@ -86,6 +86,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .split p.after-list { margin-top: 1rem; }
 /* Same text style as .lead, used for "Selected courses for" above it. */
 .year { font-size: 1.3rem; font-weight: 400; line-height: 1.5; letter-spacing: 0; margin: 1.5rem 0 1rem; }
+.year small { font-size: 1rem; color: var(--soft); }
 .split > h3 { font-size: 1.35rem; margin: 0; }
 .courses li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1rem; padding-bottom: .8rem; line-height: 1.45; }
 .courses .code { color: var(--soft); }
