@@ -2,7 +2,7 @@
 #   name:  required
 #   url:   optional, personal page (starts with https:// or http://)
 #   areas: optional, two to five keywords, about 80 characters at most so they fit on one line.
-#          Use the shared keywords where they fit: algorithms, artificial intelligence, causal inference, finance,
+#          Use the shared keywords where they fit: algorithms, applied probability, artificial intelligence, causal inference, finance,
 #          game theory, machine learning, market design, networks, optimization,
 #          statistics, stochastic systems
 #   note:  optional, for example "by courtesy"
@@ -16,7 +16,7 @@ core:
     areas: Stochastic systems, networks, health care
   - name: Jose Blanchet
     url: https://joseblanchet.com/
-    areas: Stochastic systems, optimization, causal inference
+    areas: Stochastic systems, optimization, applied probability
   - name: Peter Glynn
     url: https://web.stanford.edu/~glynn/
     areas: Stochastic systems, statistics, optimization
