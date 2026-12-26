@@ -13,7 +13,7 @@ edit: _data/courses.yml
   </ul>
 </section>
 {% endif %}{% endfor %}
-<h2 class="year">Last year, {{ site.last_course_year }} (additional courses not covered above)</h2>
+<h2 class="year">{{ site.last_course_year }} (additional courses not covered above)</h2>
 {% for q in quarters %}{% assign list = site.data.past_courses | where: "quarter", q %}{% if list.size > 0 %}<section class="split">
   <h3>{{ q }}</h3>
   <ul class="courses">
