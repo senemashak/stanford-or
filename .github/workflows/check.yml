@@ -1,0 +1,15 @@
+# Checks every proposed change: the data files must be valid and the site must build.
+name: Check site
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ruby scripts/check_data.rb
+      - uses: actions/jekyll-build-pages@v1
