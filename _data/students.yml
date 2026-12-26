@@ -1,0 +1,919 @@
+# PH.D. STUDENTS AND POSTDOCS, alphabetical by last name.
+# To add yourself, copy an entry. `url` is optional:
+#   - name: Your Name
+#     url: https://your-page.example
+# `note` is also optional and appears in parentheses after the name. We use it for
+# the program of current students outside MS&E, and for where past people are now.
+# No graduation years, please.
+# When someone graduates or leaves, move their entry to past_phd or past_postdocs.
+# Past people were collected from the faculty's own websites and Stanford Profiles in December 2026.
+
+phd:
+  - name: Enrica Archetti
+    url: https://enricaarchetti.com/
+  - name: Nishka Arora
+    url: https://profiles.stanford.edu/nishka-arora
+  - name: Kiana Asgari
+    url: https://profiles.stanford.edu/kiana-asgari
+  - name: Zhen Bao
+    url: https://profiles.stanford.edu/zhen-bao
+    note: ICME
+  - name: Logan Bell
+    url: https://web.stanford.edu/~lmbell/
+    note: EE
+  - name: Andrew Caosun
+    url: https://profiles.stanford.edu/andrew-caosun
+  - name: Jiale Chen
+    url: https://jialec00.github.io/
+  - name: Xin (Jennifer) Chen
+    url: https://dzcxjennifer.github.io/
+  - name: Keertana Veeramony Chidambaram
+    url: https://keertanavc.github.io/
+  - name: David Dai
+    url: https://profiles.stanford.edu/369399
+  - name: Nirjhar Das
+    url: https://nirjhar-das.github.io/
+  - name: Nikhil Devanathan
+    url: https://ndevanathan.github.io/
+    note: EE
+  - name: Shay Fazliani
+    url: https://fazliani.owlstown.net/
+    note: Math
+  - name: Miria Feng
+    url: https://scholar.google.com/citations?user=A8_MiuQAAAAJ&hl=en
+    note: EE
+  - name: Lukas Fiechtner
+    url: https://icme.stanford.edu/people/lukas-fiechtner
+    note: ICME
+  - name: Johannes Fuest
+    url: https://profiles.stanford.edu/johannes-fuest
+  - name: Ruiquan Gao
+    url: https://rqgao0422.github.io/
+    note: CS
+  - name: Wenzhi Gao
+    url: https://web.stanford.edu/~gwz
+    note: ICME
+  - name: Angikar Ghosal
+    note: GSB
+  - name: Naman Gupta
+    url: https://profiles.stanford.edu/naman-gupta
+  - name: Yinbin Han
+    url: https://yinbinhan.github.io/
+  - name: Lutong Hao
+    url: https://lutong-hao.github.io/
+  - name: Sarah Hashash
+    url: https://sarahhashash.github.io/
+    note: ICME
+  - name: Jabari Hastings
+    url: https://web.stanford.edu/~jabarih/
+    note: CS
+  - name: Yu He
+    url: https://dransyhe.github.io/
+    note: CS
+  - name: Senem Işık
+    url: https://senemashak.github.io/
+  - name: Mika Jain
+  - name: Jlateh Vincent Jappah
+    url: https://profiles.stanford.edu/jlateh-vincent-jappah
+    note: Health Policy
+  - name: Vidhata Jayaraman
+    url: https://dxdt14.github.io/
+    note: EE
+  - name: Jingwei Ji
+    url: https://drg-jingweiji.github.io/
+  - name: Jikai Jin
+    url: https://jkjin.com/
+    note: ICME
+  - name: Chartsiri Jirachotkulthorn
+    url: https://profiles.stanford.edu/chartsiri-jirachotkulthorn
+    note: ICME
+  - name: Daniel Kuelbs
+    url: https://profiles.stanford.edu/daniel-kuelbs
+    note: EE
+  - name: I-Han Lai
+    url: https://ihan-lai.com
+  - name: Jaewook Lee
+    url: https://jwlee-primal.com/
+    note: EE
+  - name: Kevin Li
+    url: https://profiles.stanford.edu/226083
+    note: Economics
+  - name: Puheng Li
+    url: https://leo-li.com/
+    note: Statistics
+  - name: Yingxi Li
+    url: https://yingxi-li.github.io/
+  - name: Shiangyi Lin
+    url: https://shiangyilin.github.io/
+    note: ICME
+  - name: Elaine Liu
+    url: https://elaines-liu.github.io/
+  - name: Hao Liu
+    url: https://msande.stanford.edu/research-impact/stories-voices/students/student-spotlight-hao-liu
+  - name: Zhangyi Liu
+    url: https://profiles.stanford.edu/zhangyi-liu
+  - name: Semyon Lomasov
+    url: https://profiles.stanford.edu/semyon-lomasov
+  - name: Miao Lu
+    url: https://miaolu3.github.io/
+  - name: Alec Madayan
+  - name: Julien Maire
+    url: https://profiles.stanford.edu/julien-maire
+  - name: Henrik Marklund
+    url: https://cs.stanford.edu/~marklund/
+    note: CS
+  - name: Ivan-Aleksandar Mavrov
+    url: https://profiles.stanford.edu/ivan-aleksandar-mavrov
+  - name: Jason Meng
+    url: https://profiles.stanford.edu/jason-jie-meng
+  - name: Anushka Murthy
+    url: https://anchmurthy.github.io
+  - name: Liam O'Carroll
+    url: https://liamocarroll.github.io/
+    note: CS
+  - name: Orrie Page
+    url: https://profiles.stanford.edu/orrie-page
+  - name: Jason Pan
+    url: https://profiles.stanford.edu/yingjian-pan
+  - name: Xueye Ping
+    url: https://profiles.stanford.edu/xueye-ping
+  - name: Khizar Qureshi
+    url: https://msande.stanford.edu/people/khizar-qureshi
+  - name: Adam Rebei
+    url: https://profiles.stanford.edu/adam-rebei
+    note: ICME
+  - name: Henry Robbins
+    url: https://henryrobbins.com/
+  - name: Sahasrajit Sarmasarkar
+    url: https://sahasrajit123.github.io/
+    note: EE
+  - name: Ayush Sawarni
+    url: https://sawarniayush.github.io/
+  - name: Nikil Selvam
+    url: https://www.nikilrs.com/
+    note: CS
+  - name: Anish Senapati
+    url: https://icme.stanford.edu/people/anish-senapati
+    note: ICME
+  - name: Arshia Soltani Moakhar
+    url: https://ckodser.github.io/
+  - name: Kimi Sun
+    url: https://scholar.google.com/citations?user=ZMNZ7x8AAAAJ&hl=en
+  - name: Shayan Talaei
+    url: https://shayantalaei.com/
+  - name: Jiyuan Tan
+    url: https://jiyuan-tan.github.io/
+  - name: Lezhi Tan
+    url: https://profiles.stanford.edu/lezhi-tan
+  - name: Eric Tang
+    url: https://sites.google.com/view/erictang
+    note: GSB
+  - name: Alex Tordjman
+    url: https://sites.google.com/view/atordjman
+    note: Economics
+  - name: Daohong Tu
+    url: https://profiles.stanford.edu/daohong-tu
+  - name: Ta-Wei Tu
+    url: https://taweitu.github.io/
+    note: CS
+  - name: Joyee Wang
+    url: https://profiles.stanford.edu/joyee-wang
+  - name: Jun (Juanran) Wang
+    url: https://profiles.stanford.edu/juanran-wang
+    note: EE
+  - name: Rose Wang
+    url: https://profiles.stanford.edu/269605
+  - name: Yinjun (Vincent) Wang
+    url: https://profiles.stanford.edu/yinjun-wang
+  - name: Anders Wikum
+    url: https://anders-wikum.github.io/
+  - name: Chenghan Xie
+    url: https://profiles.stanford.edu/chenghan-xie
+  - name: Wenqian Xing
+    url: https://wenqian-xing.github.io/
+  - name: Haoran Xu
+    url: https://hxjy.github.io/
+  - name: Wanqiao Xu
+    url: https://wanqiaox.github.io/
+  - name: Alex Yang
+    url: https://profiles.stanford.edu/zhengji-yang
+    note: ICME
+  - name: Mingwei Yang
+    url: https://sites.google.com/view/mingwei-yang
+  - name: Shengtai Yao
+    url: https://yaoshengtai.github.io/
+  - name: Annika Younge
+    url: https://annikayounge.com/
+  - name: Chenyi Zhang
+    url: https://chenyizhang2000.github.io/
+    note: CS
+  - name: Wanyu Zhang
+    url: https://zwyhahaha.github.io
+  - name: Chenghan Zhou
+    url: https://www.chenghanzh.com/
+    note: CS
+  - name: Zixin (Jack) Zhou
+    url: https://zixinzhou.com/
+    note: CS
+  - name: Yifan Zhu
+    url: https://fanzhuyifan.github.io/
+    note: EE
+
+postdocs:
+  - name: Yann Aouidef
+    url: https://profiles.stanford.edu/yann-aouidef
+  - name: Ilyas Fatkhullin
+    url: https://fatkhullin.github.io/
+  - name: Justin Hadad
+    url: https://justinhadad.com/
+    note: Economics
+  - name: Chris Hays
+    url: https://johnchrishays.com/
+    note: Statistics
+  - name: Alex Infanger
+    url: https://alexinfanger.github.io/
+    note: EE
+  - name: Anay Mehrotra
+    url: https://anaymehrotra.com/
+  - name: Ariel Shaulker
+    url: https://profiles.stanford.edu/ariel-shewlker
+  - name: Suho Shin
+    url: https://suhoshin.github.io/
+  - name: Xizhi Tan
+    url: https://xizhitan.github.io/
+  - name: Sijing Tu
+    url: https://profiles.stanford.edu/sijing-tu
+  - name: Lars van der Laan
+    url: https://larsvanderlaan.github.io/
+  - name: Justin Whitehouse
+    url: https://jwhitehouse11.github.io/
+
+past_phd:
+  - name: Sachin Adlakha
+  - name: Akshay Agrawal
+    url: https://www.akshayagrawal.com/
+    note: Marimo
+  - name: AmirMahdi Ahmadinejad
+    url: https://scholar.google.com/citations?user=SKWHAtUAAAAJ&hl=en
+    note: Amazon
+  - name: Ekine Akuiyibo
+    note: Socotra
+  - name: Yeganeh Alimohammadi
+    url: https://yalimohammadi.github.io/
+    note: USC
+  - name: Maxwell Allman
+    note: Auctionomics
+  - name: Sigrun Andradottir
+    url: https://www2.isye.gatech.edu/people/faculty/sa/
+    note: Georgia Tech
+  - name: Guillermo Angeris
+    url: https://angeris.github.io
+    note: Bain Capital Crypto
+  - name: Christina Aperjis
+  - name: Victor Araman
+    url: https://pages.stern.nyu.edu/~varaman/
+    note: American University of Beirut
+  - name: Esteban Arcaute
+  - name: Nick Arnosti
+    url: https://nickarnosti.com/
+    note: University of Minnesota
+  - name: Dilip Arumugam
+    url: https://dilipa.github.io/
+    note: Princeton
+  - name: Arash Asadpour
+    url: https://zicklin.baruch.cuny.edu/faculty-profile/arash-asadpour/
+    note: Baruch College, CUNY
+  - name: Hernan Awad
+  - name: Bahman Bahmani
+  - name: Venkataramanan Balakrishnan
+    url: https://case.edu/engineering/about/faculty-and-staff-directory/venkataramanan-ragu-balakrishnan
+    note: Case Western Reserve University
+  - name: David Banjerdpongchai
+    url: http://pioneer.netserv.chula.ac.th/~bdavid/
+    note: Chulalongkorn University
+  - name: Craig Barratt
+    note: Intel board chair
+  - name: Shane Barratt
+    url: https://www.shanebarratt.com/
+  - name: Mohsen Bayati
+    url: https://web.stanford.edu/~bayati/
+    note: Stanford
+  - name: Rajat Bhattacharjee
+    url: https://cs.stanford.edu/people/rajatb/
+  - name: Jose Blanchet
+    url: https://joseblanchet.com/
+    note: Stanford
+  - name: James Robert Bradley
+    url: https://mason.wm.edu/faculty/directory/emeriti-faculty/bradley-j.php
+    note: "William & Mary, emeritus"
+  - name: Joshua Brakensiek
+    url: https://jbrakensiek.github.io
+    note: UC Berkeley
+  - name: Enzo Busseti
+    note: ADIA
+  - name: James Calvin
+    url: https://web.njit.edu/~calvin/
+    note: NJIT
+  - name: Yair Carmon
+    url: https://www.cs.tau.ac.il/~ycarmon/
+    note: Tel Aviv University
+  - name: Daniel Cederberg
+    url: https://dance858.github.io/
+    note: Citadel
+  - name: Simla Ceyhan
+  - name: Nathaniel Chan
+  - name: Tum Chaturapruek
+    url: http://stanford.edu/~sorathan/
+    note: Citadel Securities
+  - name: Naveed Chehrazi
+    note: Washington University in St. Louis
+  - name: Ho-Lin Chen
+    note: National Taiwan University
+  - name: Luyang Chen
+  - name: Yen Lin Chia
+  - name: Mung Chiang
+    url: https://www.northwestern.edu/president/bio/
+    note: Northwestern
+  - name: David S. Choi
+    note: Carnegie Mellon
+  - name: Jihye Choi
+  - name: Eric Chu
+    url: https://github.com/echu
+    note: Zoox
+  - name: Ya-Chi Chu
+    url: https://miniyachi.github.io/
+    note: Intuit
+  - name: Cesar Crusius
+    note: Google
+  - name: Halim Damerdji
+  - name: Pranav Dandekar
+  - name: Alexandre d'Aspremont
+    url: http://www.di.ens.fr/~aspremon/
+    note: CNRS and ENS Paris
+  - name: Jon Dattorro
+  - name: Danielle Davidian
+  - name: Jacques de Chalendar
+    url: https://bensonlab.stanford.edu/people/jacques-de-chalendar
+    note: Stanford
+  - name: Daniela P. de Farias
+  - name: Paritosh Desai
+  - name: Steven Diamond
+    url: http://stevendiamond.me/
+    note: OpenAI
+  - name: Maria Dimakopoulou
+    url: https://mdimakopoulou.github.io/
+    note: Uber
+  - name: Dominic DiPalantino
+  - name: Shi Dong
+    url: https://dongshi.me/
+    note: RadixArk
+  - name: Junting Duan
+    url: https://juntingduan.com/
+    note: University of Hong Kong
+  - name: Vincent Dufour-Décieux
+  - name: Vikranth Dwaracherla
+    url: https://scholar.google.com/citations?user=ir7j5AkAAAAJ
+    note: Google DeepMind
+  - name: Aldis Elfarsdottir
+  - name: Mihaela Enachescu
+  - name: Eva Diane Erdmann
+  - name: Yang Fan
+    note: Cubist Systematic Strategies
+  - name: Vivek Farias
+    url: https://web.mit.edu/vivekf/www/
+    note: MIT
+  - name: Maryam Fazel
+    url: https://people.ece.uw.edu/fazel_maryam/
+    note: University of Washington
+  - name: Eric Feron
+    note: KAUST
+  - name: Johannes Ferstad
+  - name: Florian Fiaux
+  - name: Zachary Frangella
+    url: https://zfrangella.github.io/
+    note: Granica
+  - name: Anqi Fu
+    url: https://anqif.github.io
+    note: NYU
+  - name: Nikhil Garg
+    url: https://gargnikhil.com
+    note: Cornell
+  - name: Lodewijk Gelauff
+  - name: Arpita Ghosh
+    url: http://www.arpitaghosh.com
+  - name: Arpit Goel
+  - name: Mohak Goyal
+    url: https://sites.google.com/view/mohakg/home
+    note: Meta
+  - name: Michael Grant
+  - name: Andrei Graur
+    url: https://sites.google.com/view/agraur/home
+    note: EPFL
+  - name: Grace Guan
+    url: https://guanzgrace.github.io
+    note: Stripe
+  - name: Jorge Guijarro-Ordonez
+  - name: David Hallac
+    note: Viaduct
+  - name: Jiarui (Jared) Han
+    note: Citadel
+  - name: Arash Hassibi
+    note: Joinedapp
+  - name: Shane Henderson
+    url: https://people.orie.cornell.edu/shane/
+    note: Cornell
+  - name: Maria del Mar Hershenson
+    note: Pear VC
+  - name: Haitham Hindi
+    url: https://sites.google.com/site/hhindi1969/
+    note: Amazon
+  - name: Timothy Holliday
+  - name: Corinne Horn
+  - name: Ming-hua Hsieh
+    url: https://rirc.nccu.edu.tw/en/professor-morgan-m-h-hsieh/
+    note: National Chengchi University
+  - name: Kan-Lin Hsiung
+    note: Yuan Ze University
+  - name: Xinru Hua
+  - name: Te-Yuan Huang
+    url: https://yuba.stanford.edu/~huangty/
+    note: Netflix
+  - name: Yue Hui
+  - name: Krishnamurthy Iyer
+    url: https://iyerkri.github.io/
+    note: University of Minnesota
+  - name: Hong Jun Jeon
+    url: https://hjj3on.github.io/
+    note: Tesla
+  - name: Seungwon Jeong
+    url: https://sites.google.com/site/eugenejeong/
+    note: KAIST
+  - name: Zhihao Jiang
+    url: https://sites.google.com/view/zhihaojiang/home
+  - name: Yujia Jin
+    url: https://web.stanford.edu/~yujiajin/
+  - name: Kasper Johansson
+    url: https://kasperjo.github.io/
+    note: Citadel
+  - name: Siddharth Joshi
+    note: Nomura
+  - name: Sandeep Juneja
+    url: https://sandeep-juneja.github.io
+    note: Ashoka University
+  - name: Anmol Kagrecha
+    url: https://akagrecha.github.io/
+    note: Microsoft
+  - name: Jamie Kang
+    url: https://kang-jamie.github.io/
+    note: Google
+  - name: Yi-Hao (Edward) Kao
+    note: Two Sigma
+  - name: Michael Kapralov
+    url: https://theory.epfl.ch/kapralov/
+    note: EPFL
+  - name: Ishani Karmarkar
+    url: https://ishanikarmarkar.github.io/
+  - name: Abbas Kazerouni
+    url: https://scholar.google.com/citations?user=xgCsWGUAAAAJ
+    note: Meta
+  - name: Carson Kent
+  - name: Suleyman Kerimov
+    url: https://kerimovsuleyman.github.io/
+    note: Rice
+  - name: Arezou Keshavarz
+    note: Google
+  - name: Kristen Kessel
+  - name: Nasser Khraishi
+    note: Monere
+  - name: Anthony Kim
+    note: Sungkyunkwan University
+  - name: Jongho Kim
+    note: Meta
+  - name: Seung-Jean Kim
+    note: Cubist Systematic Strategies
+  - name: Kwangmoo Koh
+  - name: Craig Kollman
+  - name: Aleksandra Korolova
+    url: https://www.korolova.com/
+    note: Princeton
+  - name: Matt Kraning
+  - name: Saurabh Kumar
+    url: https://szk9876.github.io/
+    note: Google DeepMind
+  - name: Hui Lan
+    url: https://hlan-98.github.io/
+  - name: Matt V. Leduc
+    url: https://sites.google.com/site/mattvleduc/
+    note: Paris School of Economics
+  - name: David Lee
+    url: https://campusdirectory.ucsc.edu/cd_detail?uid=dlee105
+    note: UC Santa Cruz
+  - name: Shing-Hoi Lee
+  - name: Sven Lerner
+  - name: Hannah Li
+    note: Columbia
+  - name: Wanyi Dai Li
+    url: https://wanyidaili.com/
+    note: MATS
+  - name: Xiaocheng Li
+    url: https://xiaocheng-li.github.io/
+    note: Imperial College London
+  - name: Xiaoming Li
+    note: Anyka
+  - name: Bar Light
+    url: https://sites.google.com/view/barlight
+    note: National University of Singapore
+  - name: Eunji Lim
+    url: https://www.adelphi.edu/faculty/profiles/profile.php?PID=0868
+    note: Adelphi University
+  - name: Sirui Lin
+  - name: Zihan Lin
+    url: https://sites.google.com/view/zihanlin/home
+    note: Hudson River Trading
+  - name: Thomas Lipp
+    note: SpaceX
+  - name: Yang P. Liu
+    url: https://yangpliu.github.io/
+    note: Carnegie Mellon
+  - name: Yueyang Liu
+    url: https://yuey7x.github.io/
+    note: Rice
+  - name: Miguel Lobo
+    note: INSEAD
+  - name: Peter Lofgren
+    url: https://cs.stanford.edu/~plofgren/
+    note: Stripe
+  - name: Wing Wah Loh
+  - name: Robert Lorenz
+    note: Apple
+  - name: Kyriakos Lotidis
+    url: https://klotidis.github.io/
+  - name: Xiuyuan (Lucy) Lu
+    url: https://scholar.google.com/citations?user=SPL_2lIAAAAJ
+    note: Google DeepMind
+  - name: Chris Luhrs
+  - name: Eric Luxenberg
+    url: https://www.ericluxenberg.com/
+    note: Gridmatic
+  - name: Costis Maglaras
+    note: Columbia
+  - name: Alessandro Magnani
+    note: Walmart
+  - name: Rahul Makhijani
+  - name: Vahideh Manshadi
+    url: https://faculty.som.yale.edu/vahidehmanshadi/
+    note: Yale
+  - name: Xiao Mao
+    url: https://matthew99a.github.io/
+  - name: Kahn Mason
+    note: Jane Street
+  - name: Jacob Mattingley
+    note: Apple
+  - name: Bennet Meyers
+    url: https://github.com/bmeyers
+    note: SLAC
+  - name: Ciamac Moallemi
+    url: https://www.moallemi.com/ciamac/
+    note: Columbia
+  - name: Nicholas Moehle
+    url: http://www.nicholasmoehle.com/
+    note: D. E. Shaw
+  - name: Faidra Monachou
+    url: https://faidramonachou.github.io/
+    note: Yale
+  - name: Mohammad Mousavi
+  - name: David Muñoz
+    note: ITAM
+  - name: Almir Mutapcic
+    note: Sarajevo School of Science and Technology
+  - name: Marvin Nakayama
+    url: https://web.njit.edu/~marvin/
+    note: NJIT
+  - name: Hongseok Namkoong
+    url: https://hsnamkoong.github.io
+    note: Columbia
+  - name: Hamid Nazerzadeh
+    url: https://www.hamidnz.net/
+    note: USC and Uber
+  - name: Afshin Nikzad
+    url: https://afshin-nikzad.com/
+    note: USC
+  - name: Parth Nobel
+    url: https://ptnobel.github.io/
+  - name: Steve Norman
+    url: https://profiles.ucalgary.ca/stephen-alexander-norman
+    note: University of Calgary
+  - name: Brendan O'Donoghue
+    url: http://bodono.github.io/
+    note: Google DeepMind
+  - name: Mehmet Giray Ogut
+    note: Millennium
+  - name: Tava Lennon Olsen
+    note: Melbourne Business School
+  - name: Mariana Olvera-Cravioto
+    note: UNC Chapel Hill
+  - name: Dan O'Neill
+    url: http://www.stanford.edu/~dconeill/
+    note: Stanford
+  - name: Ian Osband
+    url: https://ianosband.com/
+    note: Google DeepMind
+  - name: Shayan Oveis Gharan
+    url: https://homes.cs.washington.edu/~shayan/
+    note: University of Washington
+  - name: Michael Padilla
+    note: Knock
+  - name: Neal Parikh
+    note: SevenFifty
+  - name: Beomsoo Park
+    note: Morgan Stanley
+  - name: Jaehyun Park
+    url: https://jaehyunp.github.io/profile/
+  - name: Youngsuk Park
+    url: https://youngsuk0723.github.io/
+    note: Amazon
+  - name: Tetiana Parshakova
+    url: https://parshakova.github.io/
+    note: OpenAI
+  - name: Benjamin Plaut
+    url: https://bplaut.github.io
+    note: FAR.AI
+  - name: Tristan Pollner
+    url: https://www.tristanpollner.com/
+  - name: Ian Post
+  - name: Yanlin Qu
+    url: https://quyanlin.github.io/
+    note: CUHK-Shenzhen
+  - name: Geoff Ramseyer
+    url: https://www.scs.stanford.edu/~geoff/
+  - name: Pratik Rathore
+    url: https://pratikrathore8.github.io/
+    note: Citadel Securities
+  - name: Chang-Han Rhee
+    url: https://chrhee.github.io/
+    note: Northwestern
+  - name: Carlos Riquelme
+    url: https://rikel.github.io
+    note: Microsoft AI
+  - name: Mohammad Roghani
+    url: https://mohammadroghani.github.io/
+    note: Google Research
+  - name: Brad Romine
+  - name: Farnaz Ronaghi
+    note: NovoEd
+  - name: Paat Rusmevichientong
+    note: USC
+  - name: Dan Russo
+    url: http://djrusso.github.io
+    note: Columbia
+  - name: Ernest Ryu
+    url: https://ernestryu.com/
+    note: UCLA and OpenAI
+  - name: Sukolsak Sakshuwong
+  - name: Peter Salzman
+  - name: Sikandar Samar
+  - name: Maximilian Schaller
+    url: https://maxschaller.github.io/
+    note: Citadel
+  - name: Sven Schmit
+    url: https://svenschmit.com/
+  - name: Elizabeth Schwerer
+  - name: Perwez Shahabuddin
+    note: in memoriam
+  - name: Ali Shameli
+    url: https://alishameli.github.io/
+  - name: Yuan Shi
+  - name: Rajendra Shinde
+  - name: Kirankumar Shiragur
+    url: https://sites.google.com/view/kiran-shiragur
+    note: Microsoft Research India
+  - name: Nian Si
+    url: https://niansi.me/
+    note: HKUST
+  - name: Joelle Skaf
+    note: Google
+  - name: Nolan Skochdopole
+    note: Uber
+  - name: Ravi Sojitra
+    url: https://ravisoji.com/
+  - name: Jun Sun
+    note: JP Morgan
+  - name: Qingyun Sun
+  - name: Yuqing Sun
+  - name: Roberto Szechtman
+    url: https://faculty.nps.edu/rszechtm/
+    note: Naval Postgraduate School
+  - name: Reza Takapoui
+    note: Jump Trading
+  - name: Mojtaba Tefagh
+    note: Sharif University
+  - name: Kevin Tian
+    url: https://kjtian.github.io/
+    note: UT Austin
+  - name: Waraporn Tongprasit
+    note: Morgan Stanley
+  - name: Marcelo Torres
+  - name: Jonathan Tuck
+    note: Citadel
+  - name: Madeleine Udell
+    url: https://web.stanford.edu/~udell/
+    note: Stanford
+  - name: Baris Ungun
+    note: Insitro
+  - name: Mike Van Ness
+    url: https://mvanness354.github.io/blog/
+    note: Uber
+  - name: David Walsh
+  - name: Kianna Wan
+  - name: Rob J. Wang
+    url: https://robjwang.github.io
+    note: Stripe
+  - name: Shengbo Wang
+    url: https://shengbo-wang.github.io/
+    note: USC
+  - name: Yang Wang
+    note: Jump Trading
+  - name: Amy Ward
+    url: https://voices.uchicago.edu/amyward/
+    note: Chicago Booth
+  - name: Gabriel Weintraub
+    note: Stanford
+  - name: Zheng Wen
+    url: http://www.zheng-wen.com/
+    note: OpenAI
+  - name: Nick West
+  - name: Eugene Wong
+  - name: Linjia Wu
+  - name: Shao-Po (Clive) Wu
+    note: HealthCrowd
+  - name: Wei Wu
+  - name: Yu Wu
+  - name: Lin Xiao
+    url: https://linxiaolx.github.io/
+    note: Meta
+  - name: Jin Xie
+    url: https://jinnyxie1024.github.io/
+    note: Fireworks AI
+  - name: Ruoxuan Xiong
+    url: https://datascience.emory.edu/people/bios/xiong-ruoxuan.html
+    note: Emory
+  - name: Huanzhong Xu
+  - name: Xiang (Robbie) Yan
+    note: Advance.AI
+  - name: Alan Yang
+    url: https://scholar.google.com/citations?user=1R3tMcYAAAAJ&hl=en
+    note: Meta
+  - name: Qinping (Chinping) Yang
+    note: Xilient
+  - name: Tzu-Hui Yang
+  - name: Ye Ye
+  - name: Sunghee Yun
+    url: https://sungheeyun.github.io/
+    note: Erudio Bio
+  - name: Greg Zanotti
+  - name: Assaf Zeevi
+    note: Columbia
+  - name: Erica Zhang
+    url: https://ericavanee.github.io/
+  - name: Fan Zhang
+    url: https://andyzhang92.github.io/
+    note: Two Sigma
+  - name: Hongyang Zhang
+    url: https://www.hongyangzhang.com/
+    note: Northeastern
+  - name: Junzi Zhang
+    url: http://web.stanford.edu/~junziz/
+    note: Amazon
+  - name: Teng Zhang
+  - name: Xiaowei Zhang
+    url: https://xiaoweiz.github.io/
+    note: HKUST
+  - name: Xuhui Zhang
+  - name: Zhenyuan Zhang
+    url: https://hungryzzy.github.io/
+    note: MIT
+  - name: Junyao Zhao
+    url: https://junyao-zhao.github.io/
+    note: IRIF, Paris
+  - name: Zeyu Zheng
+    url: https://vcresearch.berkeley.edu/faculty/zeyu-zheng
+    note: UC Berkeley
+  - name: Zhengqing Zhou
+  - name: Zhengyuan Zhou
+    url: https://pages.stern.nyu.edu/~zzhou/
+    note: NYU
+  - name: Jason Zhu
+  - name: Zheqing (Bill) Zhu
+    url: https://www.zheqingbillzhu.com/
+    note: Pokee AI
+  - name: Jiacheng Zou
+    url: https://jiachzou.github.io/
+    note: Uber
+  - name: Argyrios Zymnis
+
+past_postdocs:
+  - name: Alnur Ali
+    url: https://www.alnurali.com/
+  - name: Nima Anari
+    url: https://nimaanari.com/
+    note: Stanford
+  - name: Siddhartha Banerjee
+    url: https://sidbanerjee.orie.cornell.edu/
+    note: Cornell
+  - name: Soheil Behnezhad
+    url: http://behnezhad.com/
+    note: Northeastern
+  - name: Loc Bui
+  - name: Nico Christianson
+    url: https://nicochristianson.com/
+    note: Johns Hopkins
+  - name: Yining Dong
+    note: City University of Hong Kong
+  - name: Laurent El Ghaoui
+    note: UC Berkeley
+  - name: Roger Germundsson
+    note: Wolfram Research
+  - name: Pontus Giselsson
+    note: Lund University
+  - name: Tom Goldstein
+    url: http://www.cs.umd.edu/~tomg/
+    note: University of Maryland
+  - name: Ramakrishna Gummadi
+  - name: Nima Haghpanah
+    url: https://nimahaghpanah.com/
+    note: Yale
+  - name: Anders Hansson
+    note: Linköping University
+  - name: Bar Ifrach
+  - name: Joakim Jalden
+    note: KTH Stockholm
+  - name: Mikael Johansson
+    url: http://people.kth.se/~mikaelj
+    note: KTH Stockholm
+  - name: Vijay Kamble
+    url: https://sites.google.com/site/vijaysukumarkamble/
+    note: University of Illinois Chicago
+  - name: Connor Lawless
+    url: https://conlaw.github.io/
+    note: Percepta AI
+  - name: Jiajin Li
+    url: https://gerrili1996.github.io/
+    note: University of British Columbia
+  - name: Vahid Liaghat
+    note: Meta
+  - name: Yang Liu
+    url: https://yang-liu16.github.io/
+    note: CUHK-Shenzhen
+  - name: Walaa Moursi
+    url: https://uwaterloo.ca/combinatorics-and-optimization/about/people/wmoursi
+    note: University of Waterloo
+  - name: Uri Nadav
+  - name: Viet Anh Nguyen
+    url: https://www.se.cuhk.edu.hk/people/academic-staff/prof-viet-anh-nguyen/
+    note: Chinese University of Hong Kong
+  - name: Rad Niazadeh
+    url: https://faculty.chicagobooth.edu/rad-niazadeh
+    note: Chicago Booth
+  - name: Hui Ouyang
+    url: https://sites.google.com/view/huiouyang
+  - name: Panos Patrinos
+    url: https://homes.esat.kuleuven.be/~ppatrino/
+    note: KU Leuven
+  - name: Mohammad Rasouli
+  - name: Virag Shah
+    url: https://virags.github.io
+    note: Uber
+  - name: Srinivas Shakkottai
+    url: https://engineering.tamu.edu/electrical/profiles/sshakkottai.html
+    note: "Texas A&M"
+  - name: Xinyue Shen
+    url: https://xinyueshen.github.io
+    note: Meta
+  - name: Rajan Vaish
+    url: http://www.rajanvaish.com/
+    note: Easel AI
+  - name: Lieven Vandenberghe
+    url: http://www.ee.ucla.edu/~vandenbe/
+    note: UCLA
+  - name: David Wajc
+    url: https://sites.google.com/view/david-wajc
+    note: Technion
+  - name: Kangning Wang
+    url: https://people.cs.rutgers.edu/~kn.w/
+    note: Rutgers
+  - name: Anna Winnicki
+    url: https://sites.google.com/view/annawinnicki
+  - name: Matt Wytock
+    note: Gridmatic
+  - name: Wenhao Yang
+    url: https://yangwenhaosms.github.io/
+    note: Peking University
+  - name: Jia Yuan Yu
+    url: https://www.concordia.ca/faculty/jiayuan-yu.html
+    note: Concordia University
+  - name: Sophie Yu
+    url: https://sophieyu.me/
+    note: Wharton, UPenn
+  - name: Baosen Zhang
+    url: http://zhangbaosen.github.io/
+    note: University of Washington

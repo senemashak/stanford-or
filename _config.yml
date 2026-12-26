@@ -1,0 +1,27 @@
+# Site settings. If the repository is renamed or moved, change `repo` and `baseurl`.
+title: Operations Research at Stanford
+description: The Ph.D. program in Operations Research at Stanford University.
+repo: senemashak/stanford-or     # owner/name on GitHub, used by the "Suggest an edit" links
+url: https://senemashak.github.io
+baseurl: /stanford-or            # use "" if the site moves to its own domain
+
+# Set to true once the repository exists on GitHub. Shows the "Edit this page" links in the footer.
+on_github: true
+
+# While true: shows the "proposed redesign" strip and asks search engines not to index the site.
+draft: true
+
+exclude: [README.md, CONTRIBUTING.md, scripts, Gemfile, Gemfile.lock, vendor]
+
+# Academic years shown on the Courses page.
+course_year: "2026–2027"
+last_course_year: "2025–2026"
+
+# Headings of the "Where to find us at Stanford" lists, in the order shown.
+elsewhere_areas:
+  - Operations research
+  - Algorithms
+  - Operations and information systems
+  - Statistics and causal inference
+  - Economics and market design
+  - Artificial intelligence

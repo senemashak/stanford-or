@@ -1,0 +1,24 @@
+# EVENTS, in any order. Upcoming ones appear under "Upcoming Events" on the Where to find us at Stanford page.
+# Once the date passes and the site is next rebuilt, they move to "Past Events" on their own.
+#   - date: 2027-01-05      required, YYYY-MM-DD
+#     name: Event name      required
+#     url: https://...      optional
+#     about: "One sentence" optional
+# If there are no events, leave only [] below these instructions.
+
+- date: 2027-01-05
+  name: Efficient Intelligence Lab launch
+  url: https://luma.com/674mvt1t
+  about: "Join us for an afternoon of research talks and a fireside chat on the future of AI with John Hennessy and Jeetu Patel, moderated by Amin Saberi."
+- date: 2026-04-24
+  name: "Stanford Causal Science Conference: Frontiers in AI Evaluation"
+  url: https://hai.stanford.edu/news/benchmarks-real-world-impact-causal-science-conference-explores-modern-challenges-ai
+  about: "The annual conference of the Stanford Causal Science Center, in 2026 on modern challenges in AI evaluation."
+- date: 2026-02-27
+  name: Market Design in the Age of AI
+  url: https://hai.stanford.edu/news/market-design-age-ai-key-insights-conference
+  about: "The inaugural conference of the Stanford Center for Computational Market Design, on how AI is reshaping markets and what new markets AI itself will require."
+- date: 2025-07-07
+  name: "ACM Conference on Economics and Computation (EC’25)"
+  url: https://ec25.sigecom.org/
+  about: "We hosted EC at Stanford on July 7–10, 2025, supported locally by MS&E, Economics, and SIEPR. Itai Ashlagi co-chaired the program, Ellen Vitercik co-chaired the workshops, and Vasilis Syrgkanis helped run things locally."

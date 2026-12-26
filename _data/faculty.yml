@@ -1,0 +1,95 @@
+# FACULTY. One entry per person, alphabetical by last name within each group.
+#   name:  required
+#   url:   optional, personal page (starts with https:// or http://)
+#   areas: optional, two to five keywords, about 80 characters at most so they fit on one line.
+#          Use the shared keywords where they fit: algorithms, artificial intelligence, causal inference, finance,
+#          game theory, machine learning, market design, networks, optimization,
+#          statistics, stochastic systems
+#   note:  optional, for example "by courtesy"
+
+core:
+  - name: Itai Ashlagi
+    url: http://web.stanford.edu/~iashlagi/
+    areas: Market design, game theory
+  - name: Nick Bambos
+    url: https://web.stanford.edu/~bambos/
+    areas: Stochastic systems, networks, health care
+  - name: Jose Blanchet
+    url: https://joseblanchet.com/
+    areas: Stochastic systems, optimization, causal inference
+  - name: Peter Glynn
+    url: https://web.stanford.edu/~glynn/
+    areas: Stochastic systems, statistics, optimization
+  - name: Ashish Goel
+    url: https://web.stanford.edu/~ashishg/
+    areas: Algorithms, game theory, networks
+  - name: Ruizhe Jia
+    url: https://rj2536.github.io/
+    areas: Finance, market design, machine learning
+  - name: Ramesh Johari
+    url: https://web.stanford.edu/~rjohari/
+    areas: Market design, statistics, artificial intelligence
+  - name: Irene Lo
+    url: https://sites.google.com/view/irene-lo
+    areas: Market design, game theory
+  - name: Amin Saberi
+    url: https://web.stanford.edu/~saberi/
+    areas: Algorithms, market design, artificial intelligence, networks
+  - name: Aaron Sidford
+    url: https://www.aaronsidford.com/
+    areas: Algorithms, optimization
+  - name: Vasilis Syrgkanis
+    url: https://vsyrgkanis.com/
+    areas: Causal inference, econometrics, machine learning, market design
+  - name: Madeleine Udell
+    url: https://web.stanford.edu/~udell/
+    areas: Optimization, machine learning, scientific computing
+  - name: Benjamin Van Roy
+    url: https://web.stanford.edu/~bvr/
+    areas: Reinforcement learning, alignment, artificial intelligence
+  - name: Ellen Vitercik
+    url: https://vitercik.github.io/
+    areas: Algorithms, optimization, machine learning, market design
+  - name: Renyuan Xu
+    url: https://renyuanxu.github.io/
+    areas: Finance, stochastic systems, game theory, machine learning
+  - name: Tijana Zrnic
+    url: https://tijana-zrnic.github.io/
+    areas: Statistics, machine learning, artificial intelligence
+
+affiliated:
+  - name: Stephen Boyd
+    url: https://web.stanford.edu/~boyd/
+    areas: Optimization, machine learning, finance
+    note: by courtesy
+  - name: Paul Milgrom
+    url: https://milgrom.people.stanford.edu/
+    areas: Market design, game theory
+    note: by courtesy
+  - name: Markus Pelger
+    url: https://mpelger.people.stanford.edu/
+    areas: Finance, machine learning, statistics
+  - name: Al Roth
+    url: https://web.stanford.edu/~alroth/
+    areas: Market design, game theory, experimental economics
+    note: by courtesy
+  - name: Aviad Rubinstein
+    url: https://cs.stanford.edu/~aviad/
+    areas: Algorithms, complexity, game theory
+    note: by courtesy
+
+emeritus:
+  - name: Richard Cottle
+    note: 1934–2026
+  - name: Curtis Eaves
+  - name: Warren Hausman
+    url: https://profiles.stanford.edu/warren-hausman
+  - name: Frederick Hillier
+    note: 1936–2026
+  - name: Donald Iglehart
+  - name: David Luenberger
+    note: 1937–2026
+  - name: Walter Murray
+  - name: Michael Saunders
+  - name: Yinyu Ye
+    url: https://web.stanford.edu/~yyye/

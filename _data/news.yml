@@ -1,0 +1,107 @@
+# NEWS. Newest first. The home page shows the first six; the rest are under "Earlier news".
+#   - date: 2026-12-18      required, YYYY-MM-DD
+#     title: "Headline"     required, in double quotes
+#     url: https://...      required, the original article
+#     about: "One sentence" optional, in double quotes
+#     top: true             optional, keeps the item first. Remove it when it is no longer current.
+# Department news to draw from: https://msande.stanford.edu/news
+
+- date: 2026-12-18
+  title: "Richard Cottle, Stanford professor who helped establish the mathematics of complementarity, dies at 92"
+  url: https://engineering.stanford.edu/news/richard-cottle-obituary
+  about: "Cottle helped establish a field of mathematics that connected problems in economics and engineering, and taught generations of researchers how to investigate them."
+
+- date: 2026-12-04
+  title: "The market with no prices"
+  url: https://openminds.stanford.edu/support/stories/market-with-no-prices
+  about: "Nobel laureate Alvin Roth (PhD '74, MS '72) helped design a system that turns willing but incompatible donors into lifesaving ones."
+
+- date: 2026-11-30
+  title: "Yinbin Han wins INFORMS Finance Section Best Student Paper Competition"
+  url: https://msande.stanford.edu/news/yinbin-han-wins-informs-finance-section-best-student-paper-competition
+  about: "His work helps AI systems create realistic predictions of how events unfold over time."
+
+- date: 2026-11-30
+  title: "Ramesh Johari, MS&E alums receive INFORMS RMP Section Prize"
+  url: https://msande.stanford.edu/news/ramesh-johari-mse-alums-receive-informs-rmp-section-prize
+  about: "Their work was awarded for being the best contribution to the science of pricing and revenue management."
+
+- date: 2026-11-17
+  title: "Stanford Collaboration on AI Oversight is recruiting postdoctoral researchers"
+  url: https://postdocs.stanford.edu/prospective/opportunities/open-postdoctoral-position-faculty-mentor-vasilis-syrgkanis
+  top: true
+
+- date: 2026-10-23
+  title: "Markus Pelger named Director of Advanced Financial Technologies Lab"
+  url: https://msande.stanford.edu/news/markus-pelger-named-director-advanced-financial-technologies-lab
+  about: "The AFTLab is the home of research and education on AI in finance and FinTech in the School of Engineering."
+
+- date: 2026-10-06
+  title: "Jose Blanchet, Ali Abbas named INFORMS Fellows"
+  url: https://msande.stanford.edu/news/jose-blanchet-ali-abbas-named-informs-fellows
+  about: "Professor Blanchet and Abbas (PhD '04, MS '02) are recognized for outstanding lifetime achievement in operations research and the management sciences."
+
+- date: 2026-08-16
+  title: "Ashish Goel named Stanford W. Ascherman, MD Professor in Engineering"
+  url: https://msande.stanford.edu/news/ashish-goel-named-stanford-w-ascherman-md-professor-engineering
+  about: "Professor Goel continues MS&E's track record of holding the Ascherman Professorship."
+
+- date: 2026-08-14
+  title: "Shayan Oveis Gharan receives 2026 IMU Abacus Medal"
+  url: https://msande.stanford.edu/news/shayan-oveis-gharan-receives-2026-imu-abacus-medal
+  about: "Shayan Oveis Gharan (PhD '13) won the Abacus Medal for using tools from across mathematics to boost the power of algorithms."
+
+- date: 2026-07-28
+  title: "David G. Luenberger, longtime Stanford engineering professor who brought mathematical rigor to social and economic challenges, dies at 88"
+  url: https://engineering.stanford.edu/news/david-g-luenberger-longtime-stanford-engineering-professor-who-brought-mathematical-rigor
+  about: "Luenberger's doctoral research gave rise to a technique that aerospace and robotics engineers still use to track the hidden behavior of complex systems."
+
+- date: 2026-05-21
+  title: "From benchmarks to real-world impact: Causal science conference explores modern challenges in AI evaluation"
+  url: https://hai.stanford.edu/news/benchmarks-real-world-impact-causal-science-conference-explores-modern-challenges-ai
+  about: "The conference featured remarks by MS&E Professor Ramesh Johari and poster presentations by multiple MS&E students."
+
+- date: 2026-04-08
+  title: "Frederick S. Hillier, operations research pioneer and influential textbook author, dies at 89"
+  url: https://engineering.stanford.edu/news/frederick-s-hillier-operations-research-pioneer-and-influential-textbook-author-dies-89
+  about: "Hillier's textbooks introduced operations research to generations of learners worldwide."
+
+- date: 2026-03-30
+  title: "Vasilis Syrgkanis receives Schmidt Sciences Science of Trustworthy AI award"
+  url: https://msande.stanford.edu/news/vasilis-syrgkanis-receives-schmidt-sciences-science-trustworthy-ai-award
+  about: "Prof. Syrgkanis will study how AI models might generate trustworthy explanations of their reasoning."
+
+- date: 2026-03-23
+  title: "Renyuan Xu receives JP Morgan AI Faculty Research Award"
+  url: https://msande.stanford.edu/news/renyuan-xu-receives-jp-morgan-ai-faculty-research-award
+  about: "Prof. Xu studies AI's role in financial decision making."
+
+- date: 2026-03-16
+  title: "Market design in the age of AI: Key insights from the conference"
+  url: https://hai.stanford.edu/news/market-design-age-ai-key-insights-conference
+  about: "Learn how AI is shaping markets from MS&E Professor Amin Saberi and other experts."
+
+- date: 2026-03-05
+  title: "MS&E faculty among AI Alignment Project awardees"
+  url: https://msande.stanford.edu/news/mse-faculty-among-ai-alignment-project-awardees
+  about: "Their research will study various aspects of how to ensure AI systems' output matches human intent."
+
+- date: 2026-03-04
+  title: "MS&E's contributions to first 50 years of Mathematics of Operations Research"
+  url: https://msande.stanford.edu/news/mses-contributions-first-50-years-mathematics-operations-research
+  about: "As the journal celebrates its 50th anniversary, its editors compiled a list of 50 influential papers, including several from MS&E faculty."
+
+- date: 2026-01-16
+  title: "Ashish Goel begins term as Fortinet Founders Chair of MS&E"
+  url: https://msande.stanford.edu/news/ashish-goel-begins-term-fortinet-founders-chair-mse
+  about: "Get to know Professor Goel and hear about his vision for MS&E, how to collaborate with us, and his research projects."
+
+- date: 2026-01-07
+  title: "Tijana Zrnic joins MS&E as Assistant Professor"
+  url: https://msande.stanford.edu/news/tijana-zrnic-joins-mse-assistant-professor
+  about: "Get to know Professor Zrnic and how her research helps AI systems navigate datasets with varying quality."
+
+- date: 2025-01-31
+  title: "Ellen Vitercik selected as an Early Career Fellow for AI2050 Program"
+  url: https://msande.stanford.edu/news/ellen-vitercik-selected-early-career-fellow-ai2050-program
+  about: "AI2050 fellowships recognize scholars working to create AI for a better world."

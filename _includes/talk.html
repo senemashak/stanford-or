@@ -1,0 +1,7 @@
+<article class="talk">
+  <p class="when"><time datetime="{{ include.talk.date | date: '%Y-%m-%d' }}">{{ include.talk.date | date: "%b %-d, %Y" }}</time>{% if include.talk.time %}<br>{{ include.talk.time | escape }}{% endif %}{% if include.talk.location %}<br>{{ include.talk.location | escape }}{% endif %}</p>
+  <div>
+    <h3>{% if include.talk.url %}<a href="{{ include.talk.url | escape }}">{{ include.talk.title | escape }}</a>{% else %}{{ include.talk.title | escape }}{% endif %}</h3>
+    <p>{{ include.talk.speaker | escape }}{% if include.talk.affiliation %}, {{ include.talk.affiliation | escape }}{% endif %}</p>
+  </div>
+</article>

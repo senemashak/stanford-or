@@ -1,0 +1,172 @@
+# SELECTED COURSES, shown on the Courses page. A short selection, not the full list.
+# Titles, quarters and instructors come from https://explorecourses.stanford.edu/
+# For a new academic year, move this year's entries to past_courses.yml, add the new
+# ones here, and update course_year and last_course_year in _config.yml.
+#   quarter:     Autumn, Winter, Spring or Summer
+#   code, title: required, in double quotes
+#   instructors: required
+#   url:         optional: the course's own public website, or else its Stanford Bulletin page.
+#                ExploreCourses pages need a Stanford login.
+#   description: optional: copied from ExploreCourses, on one line in double quotes.
+#                Opens under the course on the page.
+
+- quarter: Autumn
+  code: "ECON 285"
+  title: "Matching and Market Design"
+  instructors: Al Roth, Michael Ostrovsky
+  url: https://bulletin.stanford.edu/courses/econ-285
+  description: "This is an introduction to market design, intended mainly for second year PhD students in economics (but also open to other graduate students from around the university and to undergrads who have taken undergrad market design). It will emphasize the combined use of economic theory, experiments, and empirical analysis to analyze and engineer market rules and institutions. In this first quarter we will pay particular attention to matching markets, which are those in which price doesn't do all of the work, and which include some kind of application or selection process. We will also cover some of the basics of auction theory, with a particular emphasis on its connections to matching. In recent years market designers have participated in the design and implementation of a number of marketplaces, and the course will emphasize the relation between theory and practice, for example in the design of labor market clearinghouses for American doctors, school choice programs in a growing number of American cities (including New York and Boston), the allocation of organs for transplantation, online advertising auctions, and the market for transportation. Various forms of market failure will also be discussed. Assignment: One final paper. The objective of the final paper is to study an existing market or an environment with a potential role for a market, describe the relevant market design questions, and evaluate how the current market design works and/or propose improvements on the current design."
+
+- quarter: Autumn
+  code: "MS&E 203"
+  title: "Building and Evaluating AI Products"
+  instructors: Madeleine Udell, Darius Emrani, Pasha Nahass
+  url: https://web.stanford.edu/class/msande203/
+  description: "A project-based course on building AI products and agents end-to-end. Students build a real product over the quarter, justifying AI fit, navigating latency, quality, and cost trade-offs, and rigorously evaluating their own system. The course moves from an individual mechanics phase into a team build, ending in a Demo Day. Enrolled students complete a self-paced pre-course module covering git basics, AI coding tool fluency (Cursor, Claude Code, or Antigravity), eval framework basics, and API setup. Designed primarily for upper-division undergraduates and master's students, with target majors including MS&E, CS, Symbolic Systems, and EE; open to all Stanford students. Enrollment is capped at 12 teams of 4 students (48 students total)."
+
+- quarter: Autumn
+  code: "MS&E 226"
+  title: "Fundamentals of Data Science: Prediction, Inference, Causality"
+  instructors: Ramesh Johari
+  url: https://bulletin.stanford.edu/courses/ms%26e-226
+  description: "This course provides an introduction to applied data analysis, with an emphasis on providing a conceptual framework for thinking about uncertainty from machine learning, statistical, and causal perspectives. The class involves developing an interconnected understanding across these ways of thinking. Class lectures will be supplemented by data-driven problem sets and a project. Prerequisites: multivariable calculus; probability."
+
+- quarter: Autumn
+  code: "MS&E 235A"
+  title: "Markov Decision Processes"
+  instructors: Benjamin Van Roy
+  url: https://web.stanford.edu/class/msande235a/
+  description: "Formulation and solution of sequential decision problems under uncertainty as a foundation for artificial intelligence, operations research, and economics. Finite-horizon, discounted, and average reward objectives. Optimization via value iteration, policy iteration, linear programming, and reinforcement learning algorithms. Semi-Markov decision processes. Multi-armed bandits and the Gittin's index theorem. Use of partial state information. Homework assignments involve a combination of analytic and computational exercises."
+
+- quarter: Autumn
+  code: "MS&E 319"
+  title: "Efficient Generative Models"
+  instructors: Amin Saberi
+  url: https://web.stanford.edu/class/msande319/
+  description: "As generative models become central to computing, their progress increasingly depends on algorithms that trade reasoning depth, computational cost, latency, memory, and data. This course studies those tradeoffs with a primary focus on modern language models. We examine how objectives, architectures, data pipelines, inference procedures, and serving systems are shaped by computational constraints, and how these constraints open new algorithmic questions. Students give one presentation and complete either a survey or a research project. May be repeated for credit."
+
+- quarter: Autumn
+  code: "MS&E 335"
+  title: "Queueing and Scheduling in Processing Networks"
+  instructors: Nick Bambos
+  url: https://bulletin.stanford.edu/courses/ms%26e-335
+  description: "Advanced stochastic modeling and control of systems involving queueing and scheduling operations. Stability analysis of queueing systems. Key results on single queues and queueing networks. Controlled queueing systems. Dynamic routing and scheduling in processing networks. Applications to modeling, analysis and performance engineering of computing systems, communication networks, flexible manufacturing, and service systems. Prerequisite: 221 or equivalent."
+
+- quarter: Winter
+  code: "ECON 136"
+  title: "Market Design"
+  instructors: Paul Milgrom
+  url: https://bulletin.stanford.edu/courses/econ-136
+  description: "Use of incentive and algorithm theory to design practical mechanisms for matching markets with or without money payments. Matching algorithms without money have applications including school choice, organ exchanges, charitable food distribution, and some entry-level labor markets, while auction mechanisms using money have applications including natural resources, financial assets, radio spectrum, and advertising. Guests will speak about practical applications. Students must write term paper. Approved field credit for the ECON BA, BS, and Minor Programs."
+
+- quarter: Winter
+  code: "EE 364A"
+  title: "Convex Optimization I"
+  instructors: Stephen Boyd, Babak Ayazifar
+  url: https://web.stanford.edu/class/ee364a/
+  description: "Convex sets, functions, and optimization problems. The basics of convex analysis and theory of convex programming: optimality conditions, duality theory, theorems of alternative, and applications. Least-squares, linear and quadratic programs, semidefinite programming, and geometric programming. Numerical algorithms for smooth and equality constrained problems; interior-point methods for inequality constrained problems. Applications to signal processing, communications, control, analog and digital circuit design, computational geometry, statistics, machine learning, and mechanical engineering."
+
+- quarter: Winter
+  code: "MS&E 228"
+  title: "Applied Causal Inference with Machine Learning and AI"
+  instructors: Vasilis Syrgkanis
+  url: https://stanford-msande228.github.io/
+  description: "Fundamentals of modern applied causal inference. The course introduces the basic principles of causal inference and machine learning and shows how the two combine in practice to deliver causal insights and policy implications in real-world datasets, allowing for high-dimensionality and flexible estimation. Lectures provide the foundations of these new methodologies and proofs of their properties, and course assignments involve real-world data (from the social sciences and tech industry) as well as synthetic data analysis based on these methodologies. Prerequisites include mathematical maturity in probability, statistics, optimization, linear algebra, and calculus. Recommended: MS&E 226 or equivalent."
+
+- quarter: Winter
+  code: "MS&E 247"
+  title: "Decentralized Finance & Blockchain: Innovation, Applications, and Entrepreneurship"
+  instructors: Ruizhe Jia
+  url: https://bulletin.stanford.edu/courses/ms%26e-247
+  description: "This course provides a comprehensive overview of blockchain technology and decentralized finance (DeFi). It begins with an in-depth examination of the cryptocurrency value chain, exploring how tokens are issued, listed, and sustained - and uncovering the key players and financial incentives involved. The course then investigates how tokenomics and market design address inefficiencies in traditional finance. Students explore major blockchain and DeFi innovations, including public blockchains, Layer 2 solutions, decentralized exchanges, automated market makers (AMMs), and on-chain prediction markets, emphasizing both their economic principles and technological foundations. Entrepreneurial strategies for leveraging blockchain to reshape global finance are a focal point, culminating in discussions on potential future developments. Industry guest speakers provide practical insights from the field. The course is designed for broad accessibility, with no extensive technical prerequisites."
+
+- quarter: Winter
+  code: "MS&E 306"
+  title: "Seminar on Economic Foundations of AI Alignment"
+  instructors: Ramesh Johari
+  url: https://bulletin.stanford.edu/courses/ms%26e-306
+  description: "Explores recent research on AI alignment from an economic perspective, motivated by the prospect that increasingly capable AI systems may escape meaningful human control. Draws on social choice, principal-agent theory, mechanism design, and related foundations. Possible topics include preference aggregation; strategic agent behavior; oversight, auditing, and control; and liability and insurance as tools for mitigating catastrophic risk. Doubles as an exploration of how we learn with AI. Students lead weekly discussions of papers, presenting both what they learned and how they learned it, and complete a quarter-long research project. Examines a range of techniques for using AI in the learning process, with the goal of developing and sharing best practices. Enrollment is by application only and limited to 15 students, with preference to Ph.D. students. Graduate background in at least one of microeconomic theory, game theory, optimization, or machine learning is expected."
+
+- quarter: Winter
+  code: "MS&E 325"
+  title: "Diffusion, Control and Optimal Transport"
+  instructors: Jose Blanchet
+  url: https://bulletin.stanford.edu/courses/ms%26e-325
+  description: "Current stochastic models, motivated by a wide range of applications in engineering, business, and science, as well as the design and analysis of associated computational methods for performance analysis and control of such stochastic systems."
+
+- quarter: Winter
+  code: "MS&E 328"
+  title: "Foundations of Causal Machine Learning"
+  instructors: Vasilis Syrgkanis
+  url: https://stanford-msande328.github.io/
+  description: "Theoretical foundations of modern techniques at the intersection of causal inference and machine learning. Topics may include: semi-parametric inference and semi-parametric efficiency, modern statistical learning theory, Neyman orthogonality and double/debiased machine learning, theoretical foundations of high-dimensional linear regression, theoretical foundations of non-linear regression models, such as random forests and neural networks, adaptive non-parametric estimation of conditional moment models, estimation and inference on heterogeneous treatment effects, causal inference and reinforcement learning, off-policy evaluation, adaptive experimentation and inference."
+
+- quarter: Winter
+  code: "MS&E 330"
+  title: "Reliability and Validity in Artificial Intelligence"
+  instructors: Tijana Zrnic
+  url: https://tijana-zrnic.github.io/stats357/spring2026/
+  description: "This course examines the principles and methods required to make artificial intelligence (AI) systems reliable and scientifically sound. Topics include evaluation and benchmarking, notions of validity, distribution shift, causality, predictive inference, AI-assisted statistical inference, data attribution, and beyond. Problem sets will involve both mathematical components and coding projects to see the practical effects of the methods we develop."
+
+- quarter: Winter
+  code: "MS&E 347"
+  title: "Advanced Topics in Blockchain & DeFi: Research, Market Design, and Microstructure"
+  instructors: Ruizhe Jia
+  url: https://bulletin.stanford.edu/courses/ms%26e-347
+  description: "This doctoral seminar critically examines the research frontiers of Decentralized Finance, focusing on advanced topics in tokenomics, the intricacies of market design on various blockchain architectures, and the evolving market microstructure of digital assets. Students engage deeply with current literature from economics and computer science, analyze incentive structures and technical constraints, and utilize novel blockchain datasets for quantitative inquiry. The course equips students with theoretical and empirical tools for conducting cutting-edge research in this interdisciplinary field. Familiarity with game theory is recommended."
+
+- quarter: Winter
+  code: "MS&E 365"
+  title: "Topics in Market Design"
+  instructors: Itai Ashlagi, Ravi Jagadeesan
+  url: https://bulletin.stanford.edu/courses/ms%26e-365
+  description: "Market design is a field that links the rules of the of the marketplace to understand frictions, externalities and more generally economic outcomes. The course provides theoretical foundations on assignment and matching mechanisms as well as mechanism design. Emphasis on theories at the intersection of economics, CS and operations as well as applications that arise in labor markets, organ allocation, platforms. Exposes students to timely market design challenges. Guest lectures and a research project. The class offers an opportunity to begin a research project. Students read and critique papers and write and present a final paper."
+
+- quarter: Winter
+  code: "MS&E 366"
+  title: "Market Design and Resource Allocation in Non-Profit Settings"
+  instructors: Irene Lo
+  url: https://bulletin.stanford.edu/courses/ms%26e-366
+  description: "Survey of recent research on market design and resource allocation with a focus on under-explored domains in non-profit settings. Will start with classic results in allocation, matching and social choice, and discuss them in the context of relevant objectives such as social welfare and equity. Will then draw on techniques from operations research and economics to explore the design of resource allocation platforms in emerging applications including housing, humanitarian logistics, volunteer coordination, food allocation, conservation and sustainability, and informal markets in the developing world. Prerequisite: consent of instructor; background material will be covered throughout the course as necessary. May be repeated for credit."
+
+- quarter: Spring
+  code: "MS&E 206"
+  title: "Incentives in Computer Science"
+  instructors: Aviad Rubinstein
+  url: https://bulletin.stanford.edu/courses/ms%26e-206
+  description: "Many 21st-century computer science applications require the design of software or systems that interact with multiple self-interested participants. This course will provide students with the vocabulary and modeling tools to reason about such design problems. Emphasis will be on understanding basic economic and game theoretic concepts that are relevant across many application domains, and on case studies that demonstrate how to apply these concepts to real-world design problems. Topics include auction and contest design, equilibrium analysis, cryptocurrencies, design of networks and network protocols, reputation systems, social choice, and social network analysis. Case studies include BGP routing, Bitcoin, eBay's reputation system, Facebook's advertising mechanism, Mechanical Turk, and dynamic pricing in Uber/Lyft. Prerequisites: CS106B/X and CS161, or permission from the instructor."
+
+- quarter: Spring
+  code: "MS&E 219"
+  title: "AI Applications Lab"
+  instructors: Amin Saberi
+  url: https://bulletin.stanford.edu/courses/ms%26e-219
+  description: "This project-based experiential course is designed for advanced undergraduate and masters students familiar either with artificial intelligence basics or machine learning methods who are interested in studying and building AI systems in a specific application domain. The course focuses on how modern AI methods move from models to working products, including problem formulation, data and evaluation design, human feedback, deployment constraints, and the organizational choices that determine whether an AI system succeeds in practice. Applications of interest include education, health, scientific discovery, marketplaces, enterprise automation, public sector services, and creative tools."
+
+- quarter: Spring
+  code: "MS&E 223"
+  title: "Stochastic Simulation and Monte Carlo Methods"
+  instructors: Jose Blanchet
+  url: https://bulletin.stanford.edu/courses/ms%26e-223
+  description: "Modeling and simulation of stochastic systems for uncertainty quantification and decision making. Topics include generation of univariate and multivariate random variables (inversion, acceptance-rejection, Gaussian models, copulas), simulation of Brownian motion and stochastic differential equations, statistical output analysis (confidence intervals and stopping rules), variance reduction (control variates, stratification, conditional Monte Carlo), bias analysis and removal, randomized multilevel Monte Carlo, and steady-state estimation via regenerative methods. Emphasis is placed on modular simulation architectures that integrate modeling, sampling, variance reduction, debiasing, and statistical certification. Applications arise in engineering, finance, operations research, and machine learning. Prerequisites: Calculus-based probability and basic statistics. Students are expected to implement and validate simulation algorithms using modern computational tools."
+
+- quarter: Spring
+  code: "MS&E 242"
+  title: "Machine Learning for Algorithmic Trading"
+  instructors: Renyuan Xu
+  url: https://bulletin.stanford.edu/courses/ms%26e-242
+  description: "Introduces various machine learning techniques and their practical applications in quantitative finance and algorithmic trading in three modules. The first module covers various regression methods, focusing on their role in designing pairs trading strategies and statistical arbitrage. The second module introduces the foundation of reinforcement learning, emphasizing its use in high-frequency trading. Finally, the third module explores diffusion models and generative AI, highlighting their potential in financial scenario generation and stress testing for trading strategies."
+
+- quarter: Spring
+  code: "MS&E 338"
+  title: "Aligning Superintelligence"
+  instructors: Benjamin Van Roy
+  url: https://web.stanford.edu/class/msande338/
+  description: "Within a couple of decades, or less, it is plausible that humans will create an AI that is much smarter than humans in practically all domains of human activity. We refer to such an AI as a superintelligence. The alignment problem is how to make sure that such a superintelligence acts according to its creator's intent. This course is intended for a technical audience interested in thinking about this problem. Prerequisites: one graduate-level machine learning course and one course that studies agents (e.g., AI, RL, decision analysis, economics)."
+
+- quarter: Spring
+  code: "MS&E 342"
+  title: "Stochastic Systems and Learning Theory with Applications in Finance"
+  instructors: Renyuan Xu
+  url: https://bulletin.stanford.edu/courses/ms%26e-342
+  description: "The first half of this course provides a rigorous introduction to the foundations of stochastic systems and control theory in discrete-time. The second half explores the associated applications in machine learning theory, with a particular emphasis on reinforcement learning and generative diffusion models. Throughout the course, financial applications will be a central theme, including topics such as algorithmic trading (optimal execution, portfolio optimization, and smart order routing), reinforcement learning for market making, and the generation of financial scenarios and time series using diffusion-based generative models."

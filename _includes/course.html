@@ -1,0 +1,2 @@
+<li><span class="code">{{ include.c.code | escape }}</span> <div><span class="title">{% if include.c.url %}<a href="{{ include.c.url | escape }}">{{ include.c.title | escape }}</a>{% else %}{{ include.c.title | escape }}{% endif %}</span><br><span class="areas">{{ include.c.instructors | escape }}</span>{% if include.c.description %}
+<details><summary>Description<span class="sr-only"> of {{ include.c.title | escape }}</span></summary><p>{{ include.c.description | escape }}</p></details>{% endif %}</div></li>

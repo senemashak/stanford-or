@@ -1,0 +1,14 @@
+# OPERATIONS RESEARCH SEMINARS that are not on the RAIN/OR schedule (https://rain.stanford.edu).
+# Order does not matter: the site sorts by date.
+# Talks dated today or later appear under "Upcoming Events". Past talks are not shown.
+# To add the first talk, replace the [] at the bottom with an entry like this one:
+#
+#   - date: 2027-01-20            required, YYYY-MM-DD
+#     time: 4:30 – 5:30 PM        optional
+#     speaker: Full Name          required
+#     affiliation: University     optional
+#     title: "Title of the talk"  required (keep the quotes)
+#     location: Building and room optional
+#     url: https://...            optional, abstract or details
+
+[]

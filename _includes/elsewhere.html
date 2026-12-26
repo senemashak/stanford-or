@@ -1,0 +1,8 @@
+{% comment %}Lists centers.yml and related_seminars.yml together, by area. Entries with `top: true` come first in their area.{% endcomment %}
+{% assign items = site.data.centers %}{% assign listed = site.data.centers | map: "url" %}{% for s in site.data.related_seminars %}{% unless listed contains s.url %}{% if s.not_home and page.url == "/" %}{% else %}{% assign items = items | push: s %}{% endif %}{% endunless %}{% endfor %}{% assign sorted = items | sort_natural: "name" %}{% for a in site.elsewhere_areas %}{% assign group = sorted | where: "area", a %}{% if group.size > 0 %}<h3>{{ a | escape }}</h3>
+<ul class="orgs">
+  {% for c in group %}{% if c.top %}<li>{% if c.url %}<a href="{{ c.url | escape }}">{{ c.name | escape }}</a>{% else %}{{ c.name | escape }}{% endif %}{% if c.schedule %} (<a href="{{ c.schedule | escape }}">talk schedule</a>){% endif %}{% if c.about %}<br><span class="areas">{{ c.about | escape }}</span>{% endif %}{% if c.email %}<br><a class="email" href="mailto:{{ c.email | escape }}">{{ c.email | escape }}</a>{% endif %}</li>
+  {% endif %}{% endfor %}{% for c in group %}{% unless c.top %}<li>{% if c.url %}<a href="{{ c.url | escape }}">{{ c.name | escape }}</a>{% else %}{{ c.name | escape }}{% endif %}{% if c.schedule %} (<a href="{{ c.schedule | escape }}">talk schedule</a>){% endif %}{% if c.about %}<br><span class="areas">{{ c.about | escape }}</span>{% endif %}{% if c.email %}<br><a class="email" href="mailto:{{ c.email | escape }}">{{ c.email | escape }}</a>{% endif %}</li>
+  {% endunless %}{% endfor %}
+</ul>
+{% endif %}{% endfor %}

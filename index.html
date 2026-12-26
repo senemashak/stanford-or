@@ -1,0 +1,40 @@
+---
+layout: default
+title: Home
+banner: /assets/photos/seq-jim-fabry.jpg
+---
+<div class="banner">
+<section class="hero">
+  <h1>Operations Research at Stanford</h1>
+  <div>
+    <p class="lead">The discipline of operations research develops and uses mathematical, computational, and economic methods for decision-making. The field revolves around a mathematical core consisting of several fundamental topics including algorithms, optimization, applied probability, stochastic systems, statistics, causal inference, econometrics, market design, game theory, mathematical finance, machine learning, artificial intelligence...</p>
+    <p class="lead actions"><a class="button" href="{{ '/seminars/' | relative_url }}">Where to find us at Stanford</a></p>
+    <p class="lead">Our research culture is very collaborative, like our home department, <a href="https://msande.stanford.edu/">Management Science and Engineering (MS&amp;E)</a>. See <a href="{{ '/history/' | relative_url }}">our history</a> for its interdisciplinary roots.</p>
+    <p class="lead actions"><span>See some <a href="{{ '/courses/' | relative_url }}">classes we offer</a></span> <a href="{{ '/people/' | relative_url }}">Meet the people</a> <a href="{{ '/program/' | relative_url }}">Explore the Ph.D. program</a></p>
+  </div>
+</section>
+<section class="feature">
+  <h2>RAIN/OR Seminar</h2>
+  {% include rain.html %}
+  <p class="actions"><a class="button" href="https://rain.stanford.edu/#upcoming-talks">See upcoming talks</a> <a href="https://rain.stanford.edu/archive/">Talk archive</a> <a href="https://mailman.stanford.edu/mailman/listinfo/internetalgs">RAIN/OR mailing list</a></p>
+</section>
+</div>
+
+<div class="home">
+<section class="aside">
+  <h2>Elsewhere at Stanford</h2>
+  {% include elsewhere.html %}
+</section>
+<section class="news" id="news">
+  <h2>News</h2>
+  <div>
+    {% assign pinned = site.data.news | where: "top", true %}{% for n in pinned %}{% include news.html item=n %}{% endfor %}
+    {% assign shown = 0 %}{% for n in site.data.news %}{% unless n.top or shown == 6 %}{% include news.html item=n %}{% assign shown = shown | plus: 1 %}{% endunless %}{% endfor %}
+    {% if site.data.news.size > 6 %}<details>
+      <summary>Earlier news</summary>
+      {% assign seen = 0 %}{% for n in site.data.news %}{% unless n.top %}{% assign seen = seen | plus: 1 %}{% if seen > 6 %}{% include news.html item=n %}{% endif %}{% endunless %}{% endfor %}
+    </details>{% endif %}
+    <p><a href="https://msande.stanford.edu/news">All MS&amp;E news</a></p>
+  </div>
+</section>
+</div>

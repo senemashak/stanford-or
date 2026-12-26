@@ -1,0 +1,34 @@
+---
+layout: default
+title: Where to find us at Stanford
+permalink: /seminars/
+hide_title: true
+background: /assets/photos/campus-flowers.jpg
+edit: _data/seminars.yml
+---
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign talks = site.data.seminars | sort: "date" %}
+{% assign events = site.data.events | sort: "date" %}{% capture list %}{% for e in events %}{% assign d = e.date | date: "%Y-%m-%d" %}{% if d >= today %}<article class="talk">
+  <p class="when"><time datetime="{{ d }}">{{ e.date | date: "%b %-d, %Y" }}</time></p>
+  <div><h3>{% if e.url %}<a href="{{ e.url | escape }}">{{ e.name | escape }}</a>{% else %}{{ e.name | escape }}{% endif %}</h3>{% if e.about %}<p>{{ e.about | escape }}</p>{% endif %}</div>
+</article>{% endif %}{% endfor %}{% for t in talks %}{% assign d = t.date | date: "%Y-%m-%d" %}{% if d >= today %}{% include talk.html talk=t %}{% endif %}{% endfor %}{% endcapture %}{% assign shown = list | strip %}{% if shown != "" %}
+<section class="split" id="events">
+  <h2>Upcoming Events</h2>
+  <div>{{ list }}</div>
+</section>
+{% endif %}
+{% assign events = site.data.events | sort: "date" | reverse %}{% capture list %}{% for e in events %}{% assign d = e.date | date: "%Y-%m-%d" %}{% if d < today %}<article class="talk">
+  <p class="when"><time datetime="{{ d }}">{{ e.date | date: "%b %-d, %Y" }}</time></p>
+  <div><h3>{% if e.url %}<a href="{{ e.url | escape }}">{{ e.name | escape }}</a>{% else %}{{ e.name | escape }}{% endif %}</h3>{% if e.about %}<p>{{ e.about | escape }}</p>{% endif %}</div>
+</article>{% endif %}{% endfor %}{% endcapture %}{% assign shown = list | strip %}{% if shown != "" %}
+<section class="split" id="past-events">
+  <h2>Past Events</h2>
+  <div>{{ list }}</div>
+</section>
+{% endif %}
+<section class="split">
+  <h2>Centers, Labs, and Seminars</h2>
+  <div>
+    {% include elsewhere.html %}
+  </div>
+</section>

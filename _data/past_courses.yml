@@ -1,0 +1,67 @@
+# SELECTED COURSES FROM LAST YEAR, shown on the Courses page below this year's.
+# Same fields as courses.yml. Courses offered again this year are left out.
+# For a new academic year, replace these with last year's courses.yml entries that
+# are not offered again, and update last_course_year in _config.yml.
+
+- quarter: Autumn
+  code: "MS&E 319"
+  title: "Matching Theory"
+  instructors: Amin Saberi
+  url: https://web.stanford.edu/class/msande319/MatchingSpring19/
+  description: "The theory of matching with its roots in the work of mathematical giants like Euler and Kirchhoff has played a central and catalytic role in combinatorial optimization for decades. More recently, the growth of online marketplaces for allocating advertisements, rides, or other goods and services has led to new interest and progress in this area. The course starts with classic results characterizing matchings in bipartite and general graphs and explores connections with other branches of mathematics, including game theory and algebraic graph theory. Those results are complemented with models and algorithms developed for modern applications in market design, online advertising, and ride sharing. May be repeated for credit. Prerequisite: 212, CS 261, or equivalent."
+
+- quarter: Autumn
+  code: "MS&E 322"
+  title: "Stochastic Calculus and Control"
+  instructors: Jose Blanchet
+  url: https://bulletin.stanford.edu/courses/ms%26e-322
+  description: "Ito integral, existence and uniqueness of solutions of stochastic differential equations (SDEs), diffusion approximations, numerical solutions of SDEs, controlled diffusions and the Hamilton-Jacobi-Bellman equation, and statistical inference of SDEs. Applications to finance and queueing theory. Prerequisites: 221 or STATS 217: MATH 113, 115."
+
+- quarter: Autumn
+  code: "MS&E 331"
+  title: "AI for Algorithmic Reasoning and Optimization"
+  instructors: Ellen Vitercik
+  url: https://bulletin.stanford.edu/courses/ms%26e-331
+  description: "Artificial intelligence is expanding the frontier of algorithm design, enabling new ways to reason about and solve complex optimization problems. This course explores how AI methods - ranging from graph neural networks and diffusion models to large language models - can be integrated into the algorithm design pipeline. We will study how to use machine learning to design new algorithms, enhance classical algorithms with data-driven components, and optimize algorithm performance in specific application domains. Topics will span both practical approaches, such as differentiable optimization and generative AI for combinatorial problems, to theoretical perspectives, including approximation guarantees and the limits of learned algorithms."
+
+- quarter: Winter
+  code: "MS&E 235B"
+  title: "Reinforcement Learning: Behaviors and Applications"
+  instructors: Benjamin Van Roy
+  url: https://bulletin.stanford.edu/courses/ms%26e-235b
+  description: "The subject of reinforcement learning addresses the design of agents that improve decisions over time while operating within complex environments. This course covers desired agent behaviors and principled scalable approaches to realizing such behavior. Homework assignments primarily involve programming exercises carried out in Colab."
+
+- quarter: Winter
+  code: "MS&E 315"
+  title: "Combinatorial Optimization"
+  instructors: Aaron Sidford
+  url: https://bulletin.stanford.edu/courses/ms%26e-315
+  description: "Algorithms, algorithmic paradigms, and algorithmic tools for provably solving combinatorial optimization problems. Emphasis on graph optimization and discussion of approaches based on linear programming and continuous optimization. Potential optimization problems include both polynomial time solve-able problems, e.g., maximum flow, minimum cost flow, matching, assignment, minimum cut, matroid optimization, submodular function minimization, and NP-hard problems, e.g., Steiner trees, traveling salesperson, maximum cut. Potential paradigms and tools include: linear programming, multiplicative weight update method, algebraic methods, and spectral methods. Prerequisite: 161 or equivalent."
+
+- quarter: Winter
+  code: "MS&E 318"
+  title: "Safe and Constrained AI"
+  instructors: Madeleine Udell
+  url: https://madeleineudell.github.io/mse318/
+  description: "How can we design AI systems that are not only powerful but also provably safe and trustworthy? This advanced PhD seminar surveys algorithmic methods to enforce hard constraints in machine learning, reinforcement learning, and generative AI. Topics include classical constrained optimization (Lagrangian methods, robust and stochastic programming), safe reinforcement learning (trust regions, Lyapunov functions, reachability, shielding), hybrid ML-optimization methods (projection networks, solver-in-the-loop architectures), and alignment strategies for large language models (fine-tuning, model editing, tool use, and interactive alignment). Each week highlights a key theoretical result alongside state-of-the-art research, with applications spanning robotics, finance, healthcare, energy, and language models. Students will critically assess the strengths and limitations of these methods and develop final projects that apply or extend them in real-world domains. Prerequisites: optimization at the level of CME 307 or EE 364a."
+
+- quarter: Winter
+  code: "MS&E 325"
+  title: "Optimal Transport in Operations Research, Statistics, and Economics"
+  instructors: Jose Blanchet
+  url: https://25-26.bulletin.stanford.edu/courses/2186631
+  description: "Current stochastic models, motivated by a wide range of applications in engineering, business, and science, as well as the design and analysis of associated computational methods for performance analysis and control of such stochastic systems."
+
+- quarter: Winter
+  code: "OIT 666"
+  title: "Market Design in the Age of Transformative AI: Agents, Alignment, and Institutional Change"
+  instructors: Itai Ashlagi, Daniela Saban
+  url: https://bulletin.stanford.edu/courses/oit-666
+  description: "The rapid deployment of LLMs and autonomous agents may reshape how markets are structured and how participants will interact and what frictions will arise. These technologies raise questions about incentives, information, and institutional design. Examples include entry-level labor markets, transportation, healthcare, etc. This PhD-level course surveys recent theoretical and applied research at the intersection of economics, OR, and CS that may be affected by AI. The course further examines how AI-based capabilities challenge and enrich traditional approaches to market design. In what ways does the presence of autonomous agents alter strategic behavior? How should markets be designed when AI systems act as complements or substitutes for human participants? How to achieve alignment in marketplaces with AI agents? How can AI algorithms be incorporated into the design of marketplaces? The course encourages students to begin research projects in this emerging field. The course assumes basic knowledge in game theory and market design."
+
+- quarter: Spring
+  code: "MS&E 233"
+  title: "Game Theory, Data Science and AI"
+  instructors: Vasilis Syrgkanis
+  url: https://stanford-msande233.github.io/spring26/
+  description: "The course explores applied topics at the intersection of game theory, data science, and artificial intelligence. The first part of the course focuses on computational approaches to solving complex games (such as Poker), with applications in developing successful algorithmic agents for playing these games. Lectures provide the foundations of the methods underlying these computational game theory approaches (rooted in the theory of learning in games and online learning theory) and proofs of their properties, while assignments involve implementing simple variants. The second part of the course examines the interplay between data science and mechanism design. Topics include optimizing auctions and mechanisms from data, with applications to online auction markets. The course also covers methodologies for learning structural parameters in games and econometrics in games, and how these techniques are used to analyze data from strategic interactions, such as auction data. The third part of the course explores topics related to A/B testing in markets with strategic interactions, with applications to digital matching platforms such as Airbnb. Prerequisites include mathematical maturity in probability, statistics, optimization, linear algebra, and calculus."

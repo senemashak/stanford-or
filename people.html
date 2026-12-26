@@ -1,0 +1,62 @@
+---
+layout: default
+title: People
+permalink: /people/
+edit: _data/students.yml
+---
+<nav class="jump" aria-label="On this page"><a href="#Core_Faculty">Core faculty</a> <a href="#Affiliated_Faculty">Affiliated</a> <a href="#Emeritus_Faculty">Emeritus</a> <a href="#Current_Students">Current Ph.D. students</a> <a href="#Postdoctoral_Fellows">Current postdocs</a> <a href="#Past_Students">Past students</a> <a href="#Past_Postdocs">Past postdocs</a></nav>
+
+{% assign groups = "core|Core faculty|Core_Faculty,affiliated|Affiliated faculty|Affiliated_Faculty" | split: "," %}
+{% for g in groups %}{% assign p = g | split: "|" %}{% assign key = p[0] %}
+<section class="split" id="{{ p[2] }}">
+  <h2>{{ p[1] }}</h2>
+  <ul class="faculty">
+    {% for m in site.data.faculty[key] %}<li><span class="name">{% if m.url %}<a href="{{ m.url | escape }}">{{ m.name | escape }}</a>{% else %}{{ m.name | escape }}{% endif %}{% if m.note %} <small>({{ m.note | escape }})</small>{% endif %}</span> <span class="areas">{{ m.areas | escape }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<section class="split" id="Emeritus_Faculty">
+  <h2>Emeritus faculty</h2>
+  <ul class="names">
+    {% for m in site.data.faculty.emeritus %}<li>{% if m.url %}<a href="{{ m.url | escape }}">{{ m.name | escape }}</a>{% else %}{{ m.name | escape }}{% endif %}{% if m.note %} <small>({{ m.note | escape }})</small>{% endif %}</li>
+    {% endfor %}
+  </ul>
+</section>
+<section class="split" id="Current_Students">
+  <h2>Current Ph.D. students</h2>
+  <div>
+    <ul class="names">
+      {% for m in site.data.students.phd %}<li>{% if m.url %}<a href="{{ m.url | escape }}">{{ m.name | escape }}</a>{% else %}{{ m.name | escape }}{% endif %}{% if m.note %} <small>({{ m.note | escape }})</small>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+<section class="split" id="Postdoctoral_Fellows">
+  <h2>Current postdocs</h2>
+  <div>
+    <ul class="names">
+    {% for m in site.data.students.postdocs %}<li>{% if m.url %}<a href="{{ m.url | escape }}">{{ m.name | escape }}</a>{% else %}{{ m.name | escape }}{% endif %}{% if m.note %} <small>({{ m.note | escape }})</small>{% endif %}</li>
+    {% endfor %}
+    </ul>
+  </div>
+</section>
+<section class="split" id="Past_Students">
+  <h2>Past Ph.D. students</h2>
+  <div>
+    <ul class="names">
+      {% for m in site.data.students.past_phd %}<li>{% if m.url %}<a href="{{ m.url | escape }}">{{ m.name | escape }}</a>{% else %}{{ m.name | escape }}{% endif %}{% if m.note %} <small>({{ m.note | escape }})</small>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+<section class="split" id="Past_Postdocs">
+  <h2>Past postdocs</h2>
+  <div>
+    <ul class="names">
+      {% for m in site.data.students.past_postdocs %}<li>{% if m.url %}<a href="{{ m.url | escape }}">{{ m.name | escape }}</a>{% else %}{{ m.name | escape }}{% endif %}{% if m.note %} <small>({{ m.note | escape }})</small>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

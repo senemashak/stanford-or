@@ -1,0 +1,18 @@
+name: Correction or addition
+description: Tell us what is wrong or missing. No editing needed.
+title: "Correction: "
+body:
+  - type: dropdown
+    id: page
+    attributes:
+      label: Which page?
+      options: [Home, Where to find us, Courses, People, Ph.D. Program, History]
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: For a person, give the name, group, and web page. For a talk, give the date, time, place, speaker, and title. This will be public.
+    validations:
+      required: true

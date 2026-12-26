@@ -1,0 +1,31 @@
+# CENTERS, LABS, AND GROUPS, shown on the home page and the Where to find us at Stanford page, in alphabetical order.
+#   email: contact address the group publishes, optional
+#   top: true   optional, lists the entry first, ahead of the alphabetical order
+#   name, url: required     about: optional, one short sentence
+# `area` is required: one of the elsewhere_areas in _config.yml.
+
+- name: Society & Algorithms Lab (SOAL)
+  area: Algorithms
+  url: https://soal.stanford.edu/
+  about: Problems at the interface of the social and economic sciences and algorithms.
+- name: Stanford Center for Computational Market Design
+  area: Economics and market design
+  url: https://marketdesign.stanford.edu/
+  about: The interdisciplinary study of modern, complex market platforms.
+- name: Efficient Intelligence Lab
+  area: Artificial intelligence
+  url: https://luma.com/674mvt1t
+  about: Economical, accessible, and trustworthy AI systems. Launching January 5, 2027.
+- name: Stanford Collaboration on AI Oversight
+  area: Artificial intelligence
+  top: true
+  url: https://aioversight.stanford.edu/
+  about: Scientific foundations and open-source software for the oversight of agentic AI systems.
+- name: Stanford Causal Science Center (SC²)
+  area: Statistics and causal inference
+  url: https://hai.stanford.edu/centers-labs/stanford-causal-science-center
+  about: A campus-wide hub for causal inference across disciplines.
+- name: Stanford Institute for Human-Centered AI (HAI)
+  area: Artificial intelligence
+  url: https://hai.stanford.edu/
+  about: AI and data science research, education, and policy. Now includes Stanford Data Science.
