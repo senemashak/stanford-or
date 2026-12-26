@@ -37,7 +37,7 @@ core:
     areas: Algorithms, market design, artificial intelligence, networks
   - name: Aaron Sidford
     url: https://www.aaronsidford.com/
-    areas: Algorithms, optimization
+    areas: Algorithms, optimization, machine learning
   - name: Vasilis Syrgkanis
     url: https://vsyrgkanis.com/
     areas: Causal inference, econometrics, machine learning, market design
