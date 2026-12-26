@@ -12,11 +12,11 @@ Anyone with a free GitHub account can propose a change. Nothing goes live until 
    | Faculty | [`_data/faculty.yml`](_data/faculty.yml) |
    | RAIN/OR description | [`_includes/rain.html`](_includes/rain.html) |
    | OR seminars | [`_data/seminars.yml`](_data/seminars.yml) |
-   | Where to find us at Stanford: seminars | [`_data/related_seminars.yml`](_data/related_seminars.yml) |
+   | Where to find us: seminars | [`_data/related_seminars.yml`](_data/related_seminars.yml) |
    | News | [`_data/news.yml`](_data/news.yml) |
    | Courses | [`_data/courses.yml`](_data/courses.yml), last year's in [`_data/past_courses.yml`](_data/past_courses.yml) |
    | Upcoming and past events | [`_data/events.yml`](_data/events.yml) |
-   | Where to find us at Stanford: centers, labs, and groups | [`_data/centers.yml`](_data/centers.yml) |
+   | Where to find us: centers, labs, and groups | [`_data/centers.yml`](_data/centers.yml) |
    | Program information | [`program.html`](program.html) |
    | History | [`history.html`](history.html) and [`_data/history.yml`](_data/history.yml) |
    | Home page | [`index.html`](index.html) |

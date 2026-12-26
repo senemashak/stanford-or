@@ -18,9 +18,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Faded photo from the top of the home page down to the end of the RAIN/OR box, set with `banner:`. Lower .82 to make it stronger. */
 /* --menu: height of the menu above the introduction. */
 .has-banner { --menu: 5rem; overflow-x: clip; }
-@media (max-width: 68rem) { .has-banner { --menu: 7.5rem; } }
+@media (max-width: 58.5rem) { .has-banner { --menu: 7.5rem; } }
 @media (max-width: 46rem) { .has-banner { --menu: 10rem; } }
-.banner { position: relative; padding-bottom: 3rem; margin-bottom: 4rem; }
+/* Fills the window, so the white part of the page shows only after scrolling. */
+.banner { position: relative; box-sizing: border-box; min-height: calc(100vh - var(--menu) + .4rem); min-height: calc(100svh - var(--menu) + .4rem); padding-bottom: 3rem; margin-bottom: 4rem; }
+.draft ~ main .banner { min-height: calc(100vh - var(--menu) - 2rem); min-height: calc(100svh - var(--menu) - 2rem); }
 .banner .feature { background: rgb(255 255 255 / .75); margin: 0; max-width: 39rem; padding: 1.1rem 1.4rem 1.2rem; border-top-width: 3px; }
 .banner .feature h2 { font-size: 1.35rem; margin-bottom: .4rem; }
 .banner .feature p { max-width: none; font-size: 1.05rem; line-height: 1.5; }

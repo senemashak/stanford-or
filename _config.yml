@@ -17,7 +17,7 @@ exclude: [README.md, CONTRIBUTING.md, scripts, Gemfile, Gemfile.lock, vendor]
 course_year: "2026–2027"
 last_course_year: "2025–2026"
 
-# Headings of the "Where to find us at Stanford" lists, in the order shown.
+# Headings of the "Where to find us" lists, in the order shown.
 elsewhere_areas:
   - Operations research
   - Algorithms
