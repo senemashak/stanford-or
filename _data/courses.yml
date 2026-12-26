@@ -39,6 +39,13 @@
   description: "Formulation and solution of sequential decision problems under uncertainty as a foundation for artificial intelligence, operations research, and economics. Finite-horizon, discounted, and average reward objectives. Optimization via value iteration, policy iteration, linear programming, and reinforcement learning algorithms. Semi-Markov decision processes. Multi-armed bandits and the Gittin's index theorem. Use of partial state information. Homework assignments involve a combination of analytic and computational exercises."
 
 - quarter: Autumn
+  code: "MS&E 311"
+  title: "Optimization"
+  instructors: Madeleine Udell, Dan Iancu
+  url: https://bulletin.stanford.edu/courses/ms%26e-311
+  description: "Optimization entails seeking decisions that maximize objectives while satisfying constraints, with applications across engineering, business, economics, statistics, data analysis, and everyday life. This course provides an in-depth and rigorous introduction to mathematical optimization, covering how to formulate, analyze, and solve real-world problems using modern optimization theory and software. Topics include finite-dimensional linear optimization problems with continuous and discrete variables, sensitivity and duality, basic elements of convex analysis, first- and second-order optimality conditions for nonlinear optimization problems, and a discussion of important algorithmic and computational aspects related to optimization. Recommended: MATH 113, 115, or equivalent."
+
+- quarter: Autumn
   code: "MS&E 319"
   title: "Efficient Generative Models"
   instructors: Amin Karbasi, Anay Mehrotra, Amin Saberi, Grigoris Velegkas
