@@ -20,9 +20,6 @@
 - name: Statistics Seminars
   area: Statistics and causal inference
   url: https://statistics.stanford.edu/events/statistics-seminar
-- name: Stanford Institute for Human-Centered AI (HAI) Events
-  area: Artificial intelligence
-  url: https://hai.stanford.edu/events
 - name: Information Systems Laboratory (ISL) Colloquium
   area: Operations and information systems
   url: https://isl.stanford.edu/talks/about/
